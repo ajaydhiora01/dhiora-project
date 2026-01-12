@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Card Management UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Card Management System</h2>
+
+    <!-- Add / Update Form -->
+    <form id="cardForm">
+        <input type="number" id="legacy_id" placeholder="Legacy ID" required>
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="number" id="age" placeholder="Age" required>
+        <input type="text" id="aadhar" placeholder="Aadhar" required>
+        <input type="text" id="card_type" placeholder="Card Type" required>
+        <input type="text" id="status" placeholder="Status" required>
+
+        <button type="submit">Add Record</button>
+    </form>
+
+    <hr>
+
+    <!-- Update / Delete Section -->
+    <h3> Delete Record</h3>
+    <input type="number" id="update_id" placeholder="Legacy ID">
+
+    <button onclick="deleteRecord()">Delete</button>
+
+    <hr>
+
+    <!-- Load Records -->
+    <button onclick="loadData()">Load Records</button>
+
+    <pre id="output"></pre>
+
+    <script src="script.js"></script>
+</body>
+</html>
